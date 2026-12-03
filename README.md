@@ -1,6 +1,6 @@
 # symfony-bpmn-demo
 
-Version: 2.1.33
+Version: 2.1.34
 
 Demo pages of symfony-bpmn: the examples of php-bpmn, on the teams of symfony-user-demo
 
