@@ -23,14 +23,4 @@ class WexampleSymfonyBpmnDemoExtension extends AbstractWexampleSymfonyExtension
 
         $container->prependExtensionConfig('wexample_symfony_bpmn', ['paths' => [$examples]]);
     }
-
-    public function load(
-        array $configs,
-        ContainerBuilder $container
-    ): void {
-        $this->loadConfig(
-            __DIR__,
-            $container
-        );
-    }
 }
