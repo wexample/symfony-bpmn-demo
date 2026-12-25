@@ -21,6 +21,11 @@ class WexampleSymfonyBpmnDemoExtension extends AbstractWexampleSymfonyExtension
 
         $examples = dirname((string) (new ReflectionClass(BpmnXmlReader::class))->getFileName(), 4) . '/examples';
 
-        $container->prependExtensionConfig('wexample_symfony_bpmn', ['paths' => [$examples]]);
+        // Naming the examples takes the place of the default directory of
+        // symfony-bpmn: it is named with them, where the application names
+        // none of its own, so that its processes stay beside the examples.
+        $named = array_column($container->getExtensionConfig('wexample_symfony_bpmn'), 'paths');
+
+        $container->prependExtensionConfig('wexample_symfony_bpmn', ['paths' => $named ? [$examples] : ['%kernel.project_dir%/config/bpmn', $examples]]);
     }
 }
