@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-bpmn-demo",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -28,7 +28,7 @@
     "wexample/php-bpmn": ">=2.2.0",
     "wexample/symfony-bpmn": ">=6.0.0",
     "wexample/symfony-bpmn-ds": ">=3.0.0",
-    "wexample/symfony-user": ">=30.0.0",
+    "wexample/symfony-user": ">=31.0.0",
     "wexample/symfony-user-demo": ">=9.0.0"
   },
   "require-dev": {
